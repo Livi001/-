@@ -1,0 +1,6 @@
+C:\Projects\vs\Agile_TDD_Factorial\Agile_CodeSmellsRefactoring\obj\Debug\net6.0\Agile_CodeSmellsRefactoring.csproj.AssemblyReference.cache
+C:\Projects\vs\Agile_TDD_Factorial\Agile_CodeSmellsRefactoring\obj\Debug\net6.0\Agile_CodeSmellsRefactoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\vs\Agile_TDD_Factorial\Agile_CodeSmellsRefactoring\obj\Debug\net6.0\Agile_CodeSmellsRefactoring.AssemblyInfoInputs.cache
+C:\Projects\vs\Agile_TDD_Factorial\Agile_CodeSmellsRefactoring\obj\Debug\net6.0\Agile_CodeSmellsRefactoring.AssemblyInfo.cs
+C:\Projects\vs\Agile_TDD_Factorial\Agile_CodeSmellsRefactoring\obj\Debug\net6.0\Agile_CodeSmellsRefactoring.csproj.CoreCompileInputs.cache
+C:\Projects\vs\Agile_TDD_Factorial\Agile_CodeSmellsRefactoring\obj\Debug\net6.0\Agile_CodeSmellsRefactoring.sourcelink.json
